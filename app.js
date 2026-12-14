@@ -373,7 +373,7 @@
     { text: "MOUNTING USER PROFILE: SANJIV RAOTE", delay: 220, className: "highlight" },
     { text: "AFFILIATION: UNIVERSITY OF MIAMI [DATA SCIENCE & AI]", delay: 200 },
     { text: "DOUBLE MINORS: COMPUTER SCIENCE & PSYCHOLOGY", delay: 200 },
-    { text: "OPERATIONAL ROLES: AI TRAINER @ HANDSHAKE // CLOUD INTERN @ REARC", delay: 240 },
+    { text: "OPERATIONAL ROLES: AI TRAINER @ HANDSHAKE // SUMMER INTERN @ REARC", delay: 240 },
     { text: "CORE MOTTO: TRANSFORMING CHALLENGES INTO ACHIEVEMENTS", delay: 220, className: "highlight" },
     { text: "SYSTEM STATUS: 100% OPERATIONAL. ALL MODULES NOMINAL.", delay: 200, className: "success" },
     { text: "WELCOME, OPERATIVE RAOTE.", delay: 300, className: "highlight" }
@@ -438,7 +438,7 @@
   // =========================================================================
   const tabButtons = document.querySelectorAll('.tab-btn');
   const tabPanels = document.querySelectorAll('.tab-panel');
-  const tabList = ['stat', 'exp', 'perks', 'data', 'radio'];
+  const tabList = ['stat', 'exp', 'proj', 'perks', 'data', 'radio'];
 
   function switchTab(targetTabId) {
     let found = false;
@@ -479,7 +479,7 @@
     });
   });
 
-  // Keyboard navigation for tabs (Fallout style: 1-5 keys or Arrow keys)
+  // Keyboard navigation for tabs (Fallout style: 1-6 keys or Arrow keys)
   window.addEventListener('keydown', (e) => {
     if (!bootFinished) return;
 
@@ -490,7 +490,7 @@
     const currentTab = currentActive ? currentActive.getAttribute('data-tab') : 'stat';
     let currentIndex = tabList.indexOf(currentTab);
 
-    if (e.key >= '1' && e.key <= '5') {
+    if (e.key >= '1' && e.key <= '6') {
       const idx = parseInt(e.key, 10) - 1;
       if (tabList[idx]) switchTab(tabList[idx]);
     } else if (e.key === 'ArrowRight') {
